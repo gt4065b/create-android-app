@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">교실 채팅</string>
+    <string name="role_selection_title">역할을 선택하세요</string>
+    <string name="teacher_role">선생님</string>
+    <string name="student_role">학생</string>
+    <string name="your_name">이름을 입력하세요</string>
+    <string name="enter_chat">채팅방 입장</string>
+    <string name="type_message">메시지를 입력하세요...</string>
+    <string name="send">전송</string>
+    <string name="poll_button">투표</string>
+    <string name="quiz_button">퀴즈</string>
+    <string name="create_poll">투표 만들기</string>
+    <string name="poll_question">질문을 입력하세요</string>
+    <string name="option">옵션</string>
+    <string name="add_option">옵션 추가</string>
+    <string name="submit_poll">투표 시작</string>
+    <string name="vote">투표하기</string>
+    <string name="poll_results">투표 결과</string>
+    <string name="votes">표</string>
+</resources>
